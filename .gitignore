@@ -1,0 +1,26 @@
+# Build output
+node_modules/
+
+# Dependencies (Yarn PnP — no zero-installs)
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+.pnp.*
+
+# Build
+dist/
+
+# Tests
+coverage/
+
+# Env
+.env
+.env.*
+!.env.example
+
+# Data (added manually)
+data/headtohead.json
+
+# OS
+.DS_Store
