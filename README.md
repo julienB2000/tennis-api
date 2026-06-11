@@ -28,12 +28,12 @@ yarn test:cov
 
 ## Endpoints
 
-| Method | Path | Description |
-|--------|------|-------------|
-| `GET` | `/players` | All players sorted by win ratio (best → worst) |
-| `GET` | `/players/:id` | Single player by id (404 if not found) |
-| `GET` | `/stats` | Best country, average BMI, median height |
-| `POST` | `/players` | Create a new player (validated) |
+| Method | Path           | Description                                    |
+| ------ | -------------- | ---------------------------------------------- |
+| `GET`  | `/players`     | All players sorted by win ratio (best → worst) |
+| `GET`  | `/players/:id` | Single player by id (404 if not found)         |
+| `GET`  | `/stats`       | Best country, average BMI, median height       |
+| `POST` | `/players`     | Create a new player (validated)                |
 
 ## Architecture
 
@@ -45,4 +45,4 @@ yarn test:cov
 
 ## Deployed URL
 
-> TODO: add deployed URL here
+[DEPLOYED URL](https://tennis-api-production-54e8.up.railway.app/)
