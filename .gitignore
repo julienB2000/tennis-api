@@ -19,8 +19,5 @@ coverage/
 .env.*
 !.env.example
 
-# Data (added manually)
-data/headtohead.json
-
 # OS
 .DS_Store
